@@ -28,3 +28,5 @@ Submit a pull request to add awesome plugins you write or find.
 * [zfb132/frp_info](https://github.com/zfb132/frp_info) - 屏蔽或允许指定IP的用户建立SSH连接。
 * [frps-panel](https://github.com/yhl452493373/frps-panel) - 一个展示服务器信息，且支持多用户鉴权的插件，同时可以动态管理用户，可以限制用户端口、自定义域名、子域名
 * [frpc-panel](https://github.com/yhl452493373/frpc-panel) - 一个更友好的展示、管理客户端代理信息的客户端工具
+* [dreamstation625/FrpFireWall](https://github.com/dreamstation625/FrpFireWall) - FrpFireWall，一个服务端frps防火墙插件。支持地区封禁、频控策略、统一认证登录。
+* [dreamstation625/DFPanel](https://github.com/dreamstation625/DFPanel) - 一个中心化的 frp 可视化控制面板：一个 Web 界面统一管理 frps 服务端、frpc 节点与隧道，支持docker、二进制部署。
